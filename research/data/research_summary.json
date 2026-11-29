@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T10:40:57.408207+00:00",
+  "generated_at": "2026-11-29T10:43:58.114610+00:00",
   "factor_ic": [
     {
       "factor_name": "absorption",
@@ -92,8 +92,8 @@
   ],
   "regime": {
     "counts": {
-      "low": 2,
-      "normal": 6,
+      "low": 0,
+      "normal": 8,
       "high": 6
     },
     "majority_label": "normal",
@@ -150,39 +150,39 @@
       {
         "factor_a": "cvd_proxy",
         "factor_b": "ema",
-        "correlation": -0.958675
+        "correlation": -0.958034
       },
       {
         "factor_a": "cvd_proxy",
         "factor_b": "poc",
-        "correlation": -0.971837
+        "correlation": -0.971971
       },
       {
         "factor_a": "daily_volume_ratio",
         "factor_b": "volume_zscore",
-        "correlation": 0.949375
+        "correlation": 0.949388
       },
       {
         "factor_a": "distance_from_poc",
         "factor_b": "rsi",
-        "correlation": 0.857194
+        "correlation": 0.857836
       },
       {
         "factor_a": "ema",
         "factor_b": "poc",
-        "correlation": 0.993396
+        "correlation": 0.99313
       },
       {
         "factor_a": "rsi",
         "factor_b": "stochastic_k",
-        "correlation": 0.826814
+        "correlation": 0.826141
       }
     ]
   },
   "attribution": {
     "total_common_return": -0.2738957952343203,
-    "total_specific_return": -0.1563316651198599,
-    "pct_specific": 0.36336979743496967,
+    "total_specific_return": -0.15633166511985994,
+    "pct_specific": 0.3633697974349697,
     "n_trades": 7
   },
   "rule_burden": {

@@ -1,100 +1,100 @@
 {
-  "generated_at": "2026-11-30T11:58:12.058835+00:00",
+  "generated_at": "2026-12-01T19:38:58.038120+00:00",
   "factor_ic": [
     {
       "factor_name": "absorption",
-      "mean_ic": 0.021389,
-      "n_dates": 69,
+      "mean_ic": 0.027457,
+      "n_dates": 70,
       "decayed": true,
-      "first_half_mean_ic": 0.098028,
-      "second_half_mean_ic": -0.053061
+      "first_half_mean_ic": 0.097928,
+      "second_half_mean_ic": -0.043014
     },
     {
       "factor_name": "cvd_divergence",
-      "mean_ic": 0.000499,
-      "n_dates": 69,
+      "mean_ic": 0.000491,
+      "n_dates": 70,
       "decayed": false,
-      "first_half_mean_ic": -0.012142,
+      "first_half_mean_ic": -0.011795,
       "second_half_mean_ic": 0.012778
     },
     {
       "factor_name": "cvd_proxy",
-      "mean_ic": -0.03714,
-      "n_dates": 69,
+      "mean_ic": -0.035322,
+      "n_dates": 70,
       "decayed": true,
-      "first_half_mean_ic": -0.009308,
-      "second_half_mean_ic": -0.064176
+      "first_half_mean_ic": -0.007096,
+      "second_half_mean_ic": -0.063548
     },
     {
       "factor_name": "daily_volume_ratio",
-      "mean_ic": 0.068068,
-      "n_dates": 69,
+      "mean_ic": 0.064929,
+      "n_dates": 70,
       "decayed": true,
-      "first_half_mean_ic": 0.088203,
-      "second_half_mean_ic": 0.048509
+      "first_half_mean_ic": 0.074317,
+      "second_half_mean_ic": 0.055542
     },
     {
       "factor_name": "distance_from_poc",
-      "mean_ic": 0.055407,
-      "n_dates": 69,
+      "mean_ic": 0.051821,
+      "n_dates": 70,
       "decayed": true,
-      "first_half_mean_ic": 0.097964,
-      "second_half_mean_ic": 0.014066
+      "first_half_mean_ic": 0.088571,
+      "second_half_mean_ic": 0.015071
     },
     {
       "factor_name": "ema",
-      "mean_ic": 0.101545,
-      "n_dates": 69,
+      "mean_ic": 0.100188,
+      "n_dates": 70,
       "decayed": true,
-      "first_half_mean_ic": 0.155656,
-      "second_half_mean_ic": 0.04898
+      "first_half_mean_ic": 0.142355,
+      "second_half_mean_ic": 0.058022
     },
     {
       "factor_name": "macd_histogram",
-      "mean_ic": 0.042586,
-      "n_dates": 69,
+      "mean_ic": 0.040816,
+      "n_dates": 70,
       "decayed": false,
-      "first_half_mean_ic": -0.047673,
-      "second_half_mean_ic": 0.130267
+      "first_half_mean_ic": -0.047881,
+      "second_half_mean_ic": 0.129513
     },
     {
       "factor_name": "poc",
-      "mean_ic": 0.095461,
-      "n_dates": 69,
+      "mean_ic": 0.094192,
+      "n_dates": 70,
       "decayed": true,
-      "first_half_mean_ic": 0.14331,
-      "second_half_mean_ic": 0.04898
+      "first_half_mean_ic": 0.130361,
+      "second_half_mean_ic": 0.058022
     },
     {
       "factor_name": "rsi",
-      "mean_ic": 0.007007,
-      "n_dates": 69,
+      "mean_ic": 0.00405,
+      "n_dates": 70,
       "decayed": false,
-      "first_half_mean_ic": -0.015676,
-      "second_half_mean_ic": 0.029042
+      "first_half_mean_ic": -0.029356,
+      "second_half_mean_ic": 0.037457
     },
     {
       "factor_name": "stochastic_k",
-      "mean_ic": -0.01397,
-      "n_dates": 69,
+      "mean_ic": -0.013551,
+      "n_dates": 70,
       "decayed": false,
-      "first_half_mean_ic": -0.079441,
-      "second_half_mean_ic": 0.04963
+      "first_half_mean_ic": -0.092807,
+      "second_half_mean_ic": 0.065705
     },
     {
       "factor_name": "volume_zscore",
-      "mean_ic": 0.093677,
-      "n_dates": 69,
+      "mean_ic": 0.09281,
+      "n_dates": 70,
       "decayed": false,
-      "first_half_mean_ic": 0.074984,
-      "second_half_mean_ic": 0.111837
+      "first_half_mean_ic": 0.064741,
+      "second_half_mean_ic": 0.120879
     }
   ],
   "regime": {
     "counts": {
-      "low": 3,
+      "low": 4,
       "normal": 6,
-      "high": 5
+      "high": 4
     },
     "majority_label": "normal",
     "n_symbols": 14
@@ -103,86 +103,86 @@
     "weights": [
       {
         "factor_name": "absorption",
-        "weight": 0.014972
+        "weight": 0.01922
       },
       {
         "factor_name": "cvd_divergence",
-        "weight": 0.000499
+        "weight": 0.000491
       },
       {
         "factor_name": "cvd_proxy",
-        "weight": -0.025998
+        "weight": -0.024725
       },
       {
         "factor_name": "daily_volume_ratio",
-        "weight": 0.047648
+        "weight": 0.04545
       },
       {
         "factor_name": "distance_from_poc",
-        "weight": 0.038785
+        "weight": 0.036275
       },
       {
         "factor_name": "ema",
-        "weight": 0.071081
+        "weight": 0.070132
       },
       {
         "factor_name": "macd_histogram",
-        "weight": 0.042586
+        "weight": 0.040816
       },
       {
         "factor_name": "poc",
-        "weight": 0.066823
+        "weight": 0.065934
       },
       {
         "factor_name": "rsi",
-        "weight": 0.007007
+        "weight": 0.00405
       },
       {
         "factor_name": "stochastic_k",
-        "weight": -0.01397
+        "weight": -0.013551
       },
       {
         "factor_name": "volume_zscore",
-        "weight": 0.093677
+        "weight": 0.09281
       }
     ],
     "redundant_pairs": [
       {
         "factor_a": "cvd_proxy",
         "factor_b": "ema",
-        "correlation": -0.957397
+        "correlation": -0.956756
       },
       {
         "factor_a": "cvd_proxy",
         "factor_b": "poc",
-        "correlation": -0.972115
+        "correlation": -0.972248
       },
       {
         "factor_a": "daily_volume_ratio",
         "factor_b": "volume_zscore",
-        "correlation": 0.949289
+        "correlation": 0.949378
       },
       {
         "factor_a": "distance_from_poc",
         "factor_b": "rsi",
-        "correlation": 0.857523
+        "correlation": 0.85654
       },
       {
         "factor_a": "ema",
         "factor_b": "poc",
-        "correlation": 0.992874
+        "correlation": 0.99262
       },
       {
         "factor_a": "rsi",
         "factor_b": "stochastic_k",
-        "correlation": 0.825057
+        "correlation": 0.823752
       }
     ]
   },
   "attribution": {
     "total_common_return": -0.2738957952343203,
-    "total_specific_return": -0.1563316651198599,
-    "pct_specific": 0.36336979743496967,
+    "total_specific_return": -0.15633166511985994,
+    "pct_specific": 0.3633697974349697,
     "n_trades": 7
   },
   "rule_burden": {

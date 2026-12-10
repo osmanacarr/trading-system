@@ -1,6 +1,55 @@
 {
-  "generated_at": "2026-12-10T06:06:45.635518+00:00",
+  "generated_at": "2026-12-10T14:21:18.914214+00:00",
   "run_date": "2026-12-10",
   "risk_warning": "Bu adaylar RISK KATMANI TARAFINDAN REDDEDILDI (portfoy butcesi, korelasyon kumesi veya net yonlu maruziyet siniri) - paper trading'in KENDI sanal defterinde acilmadilar. Kendi gercek hesabinizda acarsaniz, korelasyon ve yon riskini SIZ yonetmelisiniz - bu kisitlar hesabiniza OTOMATIK UYGULANMAZ. 'Kalite' olcusu SADECE stratejinin kendi sinyal gucu olcumudur - gelecekteki performansin GARANTISI DEGILDIR. DENEYSEL etiketli stratejiler (bkz. her kaydin validation_status alani) DOGRULANMIS stratejilerle AYNI guven duzeyinde DEGILDIR.",
-  "entries": []
+  "entries": [
+    {
+      "symbol": "BUCIM.IS",
+      "strategy": "donchian",
+      "validation_status": "dogrulanmis",
+      "direction": -1,
+      "applicable": false,
+      "entry_price": 1.599200023829937,
+      "stop_price": 1.7687291629856874,
+      "signal_date": "2026-12-10",
+      "rejection_reason": "Brut kaldirac sinirina ulasildi (mevcut pozisyonlar butcenin tamamini kullaniyor)",
+      "atr_distance": 3.59820086466318,
+      "volume_ratio": 2.8793421158722383,
+      "body_ratio": 1.875,
+      "rsi_oversold_depth": null,
+      "ibs": null
+    },
+    {
+      "symbol": "TOASO.IS",
+      "strategy": "donchian",
+      "validation_status": "dogrulanmis",
+      "direction": 1,
+      "applicable": true,
+      "entry_price": 279.63975,
+      "stop_price": 256.7117730346013,
+      "signal_date": "2026-12-10",
+      "rejection_reason": "Brut kaldirac sinirina ulasildi (mevcut pozisyonlar butcenin tamamini kullaniyor)",
+      "atr_distance": 1.7445935182316907,
+      "volume_ratio": 2.2668656564729104,
+      "body_ratio": 2.079482205320663,
+      "rsi_oversold_depth": null,
+      "ibs": null
+    },
+    {
+      "symbol": "ETYAT.IS",
+      "strategy": "donchian",
+      "validation_status": "dogrulanmis",
+      "direction": -1,
+      "applicable": false,
+      "entry_price": 7.026485209703446,
+      "stop_price": 8.547126395052556,
+      "signal_date": "2026-12-10",
+      "rejection_reason": "Brut kaldirac sinirina ulasildi (mevcut pozisyonlar butcenin tamamini kullaniyor)",
+      "atr_distance": 0.23674201392526206,
+      "volume_ratio": 1.8373553836910783,
+      "body_ratio": 1.8599036097729977,
+      "rsi_oversold_depth": null,
+      "ibs": null
+    }
+  ]
 }

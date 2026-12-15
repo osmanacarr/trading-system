@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T17:45:43.701598+00:00",
+  "generated_at": "2026-12-15T21:55:13.981109+00:00",
   "factor_ic": [
     {
       "factor_name": "absorption",
@@ -150,32 +150,32 @@
       {
         "factor_a": "cvd_proxy",
         "factor_b": "ema",
-        "correlation": -0.940819
+        "correlation": -0.939363
       },
       {
         "factor_a": "cvd_proxy",
         "factor_b": "poc",
-        "correlation": -0.966966
+        "correlation": -0.965911
       },
       {
         "factor_a": "daily_volume_ratio",
         "factor_b": "volume_zscore",
-        "correlation": 0.951005
+        "correlation": 0.951034
       },
       {
         "factor_a": "distance_from_poc",
         "factor_b": "rsi",
-        "correlation": 0.861565
+        "correlation": 0.86173
       },
       {
         "factor_a": "ema",
         "factor_b": "poc",
-        "correlation": 0.989724
+        "correlation": 0.989709
       },
       {
         "factor_a": "rsi",
         "factor_b": "stochastic_k",
-        "correlation": 0.824814
+        "correlation": 0.824807
       }
     ]
   },

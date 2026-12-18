@@ -1,6 +1,39 @@
 {
-  "generated_at": "2026-12-18T05:06:52.322812+00:00",
+  "generated_at": "2026-12-18T20:17:21.533126+00:00",
   "run_date": "2026-12-18",
   "risk_warning": "Bu adaylar RISK KATMANI TARAFINDAN REDDEDILDI (portfoy butcesi, korelasyon kumesi veya net yonlu maruziyet siniri) - paper trading'in KENDI sanal defterinde acilmadilar. Kendi gercek hesabinizda acarsaniz, korelasyon ve yon riskini SIZ yonetmelisiniz - bu kisitlar hesabiniza OTOMATIK UYGULANMAZ. 'Kalite' olcusu SADECE stratejinin kendi sinyal gucu olcumudur - gelecekteki performansin GARANTISI DEGILDIR. DENEYSEL etiketli stratejiler (bkz. her kaydin validation_status alani) DOGRULANMIS stratejilerle AYNI guven duzeyinde DEGILDIR.",
-  "entries": []
+  "entries": [
+    {
+      "symbol": "PARSN.IS",
+      "strategy": "donchian",
+      "validation_status": "dogrulanmis",
+      "direction": -1,
+      "applicable": false,
+      "entry_price": 40.659660305023195,
+      "stop_price": 44.92933132446549,
+      "signal_date": "2026-12-18",
+      "rejection_reason": "Portfoy tahsisinde diger adaylara oncelik verildi (ayni gun birden fazla sinyal, sinirli butce)",
+      "atr_distance": 0.5621045544142176,
+      "volume_ratio": 3.3015657836922796,
+      "body_ratio": 3.961039282737369,
+      "rsi_oversold_depth": null,
+      "ibs": null
+    },
+    {
+      "symbol": "CEMTS.IS",
+      "strategy": "donchian",
+      "validation_status": "dogrulanmis",
+      "direction": -1,
+      "applicable": false,
+      "entry_price": 5.117439885616303,
+      "stop_price": 5.552025768968136,
+      "signal_date": "2026-12-18",
+      "rejection_reason": "Portfoy tahsisinde diger adaylara oncelik verildi (ayni gun birden fazla sinyal, sinirli butce)",
+      "atr_distance": 0.4602077907422975,
+      "volume_ratio": 1.9425094298914019,
+      "body_ratio": 3.000001059638578,
+      "rsi_oversold_depth": null,
+      "ibs": null
+    }
+  ]
 }

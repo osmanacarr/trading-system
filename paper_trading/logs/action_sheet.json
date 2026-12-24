@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24T05:56:31.553912+00:00",
-  "prices_updated_at": "2026-12-24T19:19:35.859491+00:00",
+  "generated_at": "2026-12-24T21:01:59.455836+00:00",
+  "prices_updated_at": "2026-12-24T21:01:59.455836+00:00",
   "run_date": "2026-12-24",
   "disclaimer": "Bu form karar destegidir, yatirim tavsiyesi degildir. Fiyatlar sinyal aninda hesaplanan degerlerdir, gercek piyasa fiyati farkli olabilir. Emirlerinizi kendi sorumlulugunuzda verin.",
   "entries": [
@@ -184,12 +184,12 @@
       "stop_price": 73487.47973149265,
       "entry_date": "2026-11-13",
       "days_open": 41,
-      "current_price": 48422.53125,
-      "stop_distance_pct": 51.762986846113414,
+      "current_price": 48556.96875,
+      "stop_distance_pct": 51.34280747599726,
       "is_near_stop": false,
       "is_new_today": false,
       "exit_explanation": "Bu pozisyon, fiyat 73487.48 seviyesine (10 gunluk takip stopu, HER GUN guncellenir) geri cekilirse KAPANACAK. Sabit bir cikis tarihi YOK - HER GUN bu formu tekrar kontrol edin.",
-      "unrealized_pnl_pct": 29.54596398445823
+      "unrealized_pnl_pct": 29.35035949575568
     },
     {
       "symbol": "BUCIM.IS",
@@ -258,6 +258,23 @@
       "is_new_today": false,
       "exit_explanation": "Bu pozisyon, fiyat 7.35 seviyesine (10 gunluk takip stopu, HER GUN guncellenir) geri cekilirse KAPANACAK. Sabit bir cikis tarihi YOK - HER GUN bu formu tekrar kontrol edin.",
       "unrealized_pnl_pct": 8.611021036151355
+    },
+    {
+      "symbol": "DEVA.IS",
+      "strategy": "donchian",
+      "validation_status": "dogrulanmis",
+      "direction": 1,
+      "applicable": true,
+      "entry_price": 74.18707652664185,
+      "stop_price": 68.3733820621064,
+      "entry_date": "2026-12-24",
+      "days_open": 0,
+      "current_price": 74.1500015258789,
+      "stop_distance_pct": 7.790450903438514,
+      "is_near_stop": false,
+      "is_new_today": true,
+      "exit_explanation": "Bu pozisyon, fiyat 68.37 seviyesine (10 gunluk takip stopu, HER GUN guncellenir) geri cekilirse KAPANACAK. Sabit bir cikis tarihi YOK - HER GUN bu formu tekrar kontrol edin.",
+      "unrealized_pnl_pct": -0.049975012493753426
     },
     {
       "symbol": "DGATE.IS",
@@ -362,23 +379,6 @@
       "unrealized_pnl_pct": 5.079080550499189
     },
     {
-      "symbol": "EREGL.IS",
-      "strategy": "donchian",
-      "validation_status": "dogrulanmis",
-      "direction": -1,
-      "applicable": false,
-      "entry_price": 38.66066030502319,
-      "stop_price": 41.715676702020524,
-      "entry_date": "2026-08-07",
-      "days_open": 139,
-      "current_price": 31.6200008392334,
-      "stop_distance_pct": 31.928132810991688,
-      "is_near_stop": false,
-      "is_new_today": false,
-      "exit_explanation": "Bu pozisyon, fiyat 41.72 seviyesine (10 gunluk takip stopu, HER GUN guncellenir) geri cekilirse KAPANACAK. Sabit bir cikis tarihi YOK - HER GUN bu formu tekrar kontrol edin.",
-      "unrealized_pnl_pct": 18.211430974641164
-    },
-    {
       "symbol": "FENER.IS",
       "strategy": "donchian",
       "validation_status": "dogrulanmis",
@@ -430,23 +430,6 @@
       "unrealized_pnl_pct": 49.974987493746866
     },
     {
-      "symbol": "GLRYH.IS",
-      "strategy": "donchian",
-      "validation_status": "dogrulanmis",
-      "direction": -1,
-      "applicable": false,
-      "entry_price": 1.5092449904680252,
-      "stop_price": 1.8013488688908827,
-      "entry_date": "2026-10-21",
-      "days_open": 64,
-      "current_price": 1.149999976158142,
-      "stop_distance_pct": 56.639035324916435,
-      "is_near_stop": false,
-      "is_new_today": false,
-      "exit_explanation": "Bu pozisyon, fiyat 1.80 seviyesine (10 gunluk takip stopu, HER GUN guncellenir) geri cekilirse KAPANACAK. Sabit bir cikis tarihi YOK - HER GUN bu formu tekrar kontrol edin.",
-      "unrealized_pnl_pct": 23.80296218167199
-    },
-    {
       "symbol": "GOZDE.IS",
       "strategy": "donchian",
       "validation_status": "dogrulanmis",
@@ -479,6 +462,23 @@
       "is_new_today": false,
       "exit_explanation": "Bu pozisyon, fiyat 7.30 seviyesine (10 gunluk takip stopu, HER GUN guncellenir) geri cekilirse KAPANACAK. Sabit bir cikis tarihi YOK - HER GUN bu formu tekrar kontrol edin.",
       "unrealized_pnl_pct": 17.54990242474848
+    },
+    {
+      "symbol": "HALKB.IS",
+      "strategy": "donchian",
+      "validation_status": "dogrulanmis",
+      "direction": 1,
+      "applicable": true,
+      "entry_price": 38.539260457992555,
+      "stop_price": 35.56281951261147,
+      "entry_date": "2026-12-24",
+      "days_open": 0,
+      "current_price": 38.52000045776367,
+      "stop_distance_pct": 7.677001324012668,
+      "is_near_stop": false,
+      "is_new_today": true,
+      "exit_explanation": "Bu pozisyon, fiyat 35.56 seviyesine (10 gunluk takip stopu, HER GUN guncellenir) geri cekilirse KAPANACAK. Sabit bir cikis tarihi YOK - HER GUN bu formu tekrar kontrol edin.",
+      "unrealized_pnl_pct": -0.04997501249375549
     },
     {
       "symbol": "INDES.IS",
@@ -515,21 +515,21 @@
       "unrealized_pnl_pct": 21.067207508988627
     },
     {
-      "symbol": "ISBTR.IS",
+      "symbol": "ISCTR.IS",
       "strategy": "donchian",
       "validation_status": "dogrulanmis",
-      "direction": -1,
-      "applicable": false,
-      "entry_price": 395302.25,
-      "stop_price": 414708.86004849355,
-      "entry_date": "2026-10-16",
-      "days_open": 69,
-      "current_price": 363000.0,
-      "stop_distance_pct": 14.244865027133208,
+      "direction": 1,
+      "applicable": true,
+      "entry_price": 12.986489542007446,
+      "stop_price": 12.165142176612324,
+      "entry_date": "2026-12-24",
+      "days_open": 0,
+      "current_price": 12.979999542236328,
+      "stop_distance_pct": 6.277791944233088,
       "is_near_stop": false,
-      "is_new_today": false,
-      "exit_explanation": "Bu pozisyon, fiyat 414708.86 seviyesine (10 gunluk takip stopu, HER GUN guncellenir) geri cekilirse KAPANACAK. Sabit bir cikis tarihi YOK - HER GUN bu formu tekrar kontrol edin.",
-      "unrealized_pnl_pct": 8.171532036561896
+      "is_new_today": true,
+      "exit_explanation": "Bu pozisyon, fiyat 12.17 seviyesine (10 gunluk takip stopu, HER GUN guncellenir) geri cekilirse KAPANACAK. Sabit bir cikis tarihi YOK - HER GUN bu formu tekrar kontrol edin.",
+      "unrealized_pnl_pct": -0.049975012493749076
     },
     {
       "symbol": "ISFIN.IS",
@@ -643,12 +643,12 @@
       "stop_price": 30.372171492422684,
       "entry_date": "2026-12-17",
       "days_open": 7,
-      "current_price": 26.360000610351562,
-      "stop_distance_pct": 15.22067825937585,
+      "current_price": 25.979999542236328,
+      "stop_distance_pct": 16.90597393216229,
       "is_near_stop": false,
       "is_new_today": false,
       "exit_explanation": "Bu pozisyon, fiyat 30.37 seviyesine (10 gunluk takip stopu, HER GUN guncellenir) geri cekilirse KAPANACAK. Sabit bir cikis tarihi YOK - HER GUN bu formu tekrar kontrol edin.",
-      "unrealized_pnl_pct": 3.8878036054699963
+      "unrealized_pnl_pct": 5.273339889353091
     },
     {
       "symbol": "KRONT.IS",
@@ -660,29 +660,29 @@
       "stop_price": 16.782140957405744,
       "entry_date": "2026-12-15",
       "days_open": 9,
-      "current_price": 21.600000381469727,
-      "stop_distance_pct": 22.30490434711817,
+      "current_price": 19.899999618530273,
+      "stop_distance_pct": 15.667631763275383,
       "is_near_stop": false,
       "is_new_today": false,
       "exit_explanation": "Bu pozisyon, fiyat 16.78 seviyesine (10 gunluk takip stopu, HER GUN guncellenir) geri cekilirse KAPANACAK. Sabit bir cikis tarihi YOK - HER GUN bu formu tekrar kontrol edin.",
-      "unrealized_pnl_pct": 13.867124583676674
+      "unrealized_pnl_pct": 4.90535628518923
     },
     {
-      "symbol": "KSTUR.IS",
+      "symbol": "KRSTL.IS",
       "strategy": "donchian",
       "validation_status": "dogrulanmis",
       "direction": -1,
       "applicable": false,
-      "entry_price": 1389.305,
-      "stop_price": 1576.1758592434255,
-      "entry_date": "2026-10-30",
-      "days_open": 55,
-      "current_price": 1340.0,
-      "stop_distance_pct": 17.625064122643696,
+      "entry_price": 4.827584923744202,
+      "stop_price": 5.273711843063689,
+      "entry_date": "2026-12-23",
+      "days_open": 1,
+      "current_price": 4.829999923706055,
+      "stop_distance_pct": 9.186582326427331,
       "is_near_stop": false,
       "is_new_today": false,
-      "exit_explanation": "Bu pozisyon, fiyat 1576.18 seviyesine (10 gunluk takip stopu, HER GUN guncellenir) geri cekilirse KAPANACAK. Sabit bir cikis tarihi YOK - HER GUN bu formu tekrar kontrol edin.",
-      "unrealized_pnl_pct": 3.5488967505335443
+      "exit_explanation": "Bu pozisyon, fiyat 5.27 seviyesine (10 gunluk takip stopu, HER GUN guncellenir) geri cekilirse KAPANACAK. Sabit bir cikis tarihi YOK - HER GUN bu formu tekrar kontrol edin.",
+      "unrealized_pnl_pct": -0.050025012506248266
     },
     {
       "symbol": "KUTPO.IS",
@@ -694,12 +694,12 @@
       "stop_price": 74.1592846668454,
       "entry_date": "2026-09-24",
       "days_open": 91,
-      "current_price": 49.619998931884766,
-      "stop_distance_pct": 49.45442616523758,
+      "current_price": 48.65999984741211,
+      "stop_distance_pct": 52.4029693781214,
       "is_near_stop": false,
       "is_new_today": false,
       "exit_explanation": "Bu pozisyon, fiyat 74.16 seviyesine (10 gunluk takip stopu, HER GUN guncellenir) geri cekilirse KAPANACAK. Sabit bir cikis tarihi YOK - HER GUN bu formu tekrar kontrol edin.",
-      "unrealized_pnl_pct": 27.68416571142902
+      "unrealized_pnl_pct": 29.083261563994515
     },
     {
       "symbol": "LINK.IS",
@@ -711,12 +711,63 @@
       "stop_price": 4.916972982946233,
       "entry_date": "2026-09-17",
       "days_open": 98,
-      "current_price": 2.109999895095825,
-      "stop_distance_pct": 133.03190651215314,
+      "current_price": 2.0199999809265137,
+      "stop_distance_pct": 143.4145064046468,
       "is_near_stop": false,
       "is_new_today": false,
       "exit_explanation": "Bu pozisyon, fiyat 4.92 seviyesine (10 gunluk takip stopu, HER GUN guncellenir) geri cekilirse KAPANACAK. Sabit bir cikis tarihi YOK - HER GUN bu formu tekrar kontrol edin.",
-      "unrealized_pnl_pct": 52.45370730628329
+      "unrealized_pnl_pct": 54.4817463936071
+    },
+    {
+      "symbol": "MAALT.IS",
+      "strategy": "donchian",
+      "validation_status": "dogrulanmis",
+      "direction": -1,
+      "applicable": false,
+      "entry_price": 630.6845000000001,
+      "stop_price": 696.0622108943576,
+      "entry_date": "2026-12-23",
+      "days_open": 1,
+      "current_price": 631.0,
+      "stop_distance_pct": 10.310968446015464,
+      "is_near_stop": false,
+      "is_new_today": false,
+      "exit_explanation": "Bu pozisyon, fiyat 696.06 seviyesine (10 gunluk takip stopu, HER GUN guncellenir) geri cekilirse KAPANACAK. Sabit bir cikis tarihi YOK - HER GUN bu formu tekrar kontrol edin.",
+      "unrealized_pnl_pct": -0.05002501250624187
+    },
+    {
+      "symbol": "MAKTK.IS",
+      "strategy": "donchian",
+      "validation_status": "dogrulanmis",
+      "direction": -1,
+      "applicable": false,
+      "entry_price": 4.357820133447647,
+      "stop_price": 5.024953632508216,
+      "entry_date": "2026-12-23",
+      "days_open": 1,
+      "current_price": 4.360000133514404,
+      "stop_distance_pct": 15.25122657411071,
+      "is_near_stop": false,
+      "is_new_today": false,
+      "exit_explanation": "Bu pozisyon, fiyat 5.02 seviyesine (10 gunluk takip stopu, HER GUN guncellenir) geri cekilirse KAPANACAK. Sabit bir cikis tarihi YOK - HER GUN bu formu tekrar kontrol edin.",
+      "unrealized_pnl_pct": -0.050025012506256225
+    },
+    {
+      "symbol": "MERIT.IS",
+      "strategy": "donchian",
+      "validation_status": "dogrulanmis",
+      "direction": -1,
+      "applicable": false,
+      "entry_price": 8.695649809360505,
+      "stop_price": 9.469297276118873,
+      "entry_date": "2026-12-23",
+      "days_open": 1,
+      "current_price": 8.699999809265137,
+      "stop_distance_pct": 8.842499812867425,
+      "is_near_stop": false,
+      "is_new_today": false,
+      "exit_explanation": "Bu pozisyon, fiyat 9.47 seviyesine (10 gunluk takip stopu, HER GUN guncellenir) geri cekilirse KAPANACAK. Sabit bir cikis tarihi YOK - HER GUN bu formu tekrar kontrol edin.",
+      "unrealized_pnl_pct": -0.050025012506240536
     },
     {
       "symbol": "MNDRS.IS",
@@ -728,12 +779,12 @@
       "stop_price": 10.512209136366057,
       "entry_date": "2026-09-24",
       "days_open": 91,
-      "current_price": 7.449999809265137,
-      "stop_distance_pct": 41.10348195301463,
+      "current_price": 7.230000019073486,
+      "stop_distance_pct": 45.39708310696769,
       "is_near_stop": false,
       "is_new_today": false,
       "exit_explanation": "Bu pozisyon, fiyat 10.51 seviyesine (10 gunluk takip stopu, HER GUN guncellenir) geri cekilirse KAPANACAK. Sabit bir cikis tarihi YOK - HER GUN bu formu tekrar kontrol edin.",
-      "unrealized_pnl_pct": 23.236594816493074
+      "unrealized_pnl_pct": 25.50343152349079
     },
     {
       "symbol": "MRSHL.IS",
@@ -745,12 +796,12 @@
       "stop_price": 1497.8190205107892,
       "entry_date": "2026-09-30",
       "days_open": 85,
-      "current_price": 953.5,
-      "stop_distance_pct": 57.0864206094168,
+      "current_price": 921.5,
+      "stop_distance_pct": 62.54140211728586,
       "is_near_stop": false,
       "is_new_today": false,
       "exit_explanation": "Bu pozisyon, fiyat 1497.82 seviyesine (10 gunluk takip stopu, HER GUN guncellenir) geri cekilirse KAPANACAK. Sabit bir cikis tarihi YOK - HER GUN bu formu tekrar kontrol edin.",
-      "unrealized_pnl_pct": 26.617154731211766
+      "unrealized_pnl_pct": 29.07992457767346
     },
     {
       "symbol": "PETKM.IS",
@@ -762,12 +813,12 @@
       "stop_price": 18.15457830699717,
       "entry_date": "2026-10-30",
       "days_open": 55,
-      "current_price": 14.760000228881836,
-      "stop_distance_pct": 22.998496107560662,
+      "current_price": 14.630000114440918,
+      "stop_distance_pct": 24.09144336969093,
       "is_near_stop": false,
       "is_new_today": false,
       "exit_explanation": "Bu pozisyon, fiyat 18.15 seviyesine (10 gunluk takip stopu, HER GUN guncellenir) geri cekilirse KAPANACAK. Sabit bir cikis tarihi YOK - HER GUN bu formu tekrar kontrol edin.",
-      "unrealized_pnl_pct": 9.067831718168273
+      "unrealized_pnl_pct": 9.868725491859934
     },
     {
       "symbol": "SARKY.IS",
@@ -779,12 +830,12 @@
       "stop_price": 20.96219862383434,
       "entry_date": "2026-10-12",
       "days_open": 73,
-      "current_price": 13.220000267028809,
-      "stop_distance_pct": 58.56428290788218,
+      "current_price": 12.75,
+      "stop_distance_pct": 64.40940097124972,
       "is_near_stop": false,
       "is_new_today": false,
       "exit_explanation": "Bu pozisyon, fiyat 20.96 seviyesine (10 gunluk takip stopu, HER GUN guncellenir) geri cekilirse KAPANACAK. Sabit bir cikis tarihi YOK - HER GUN bu formu tekrar kontrol edin.",
-      "unrealized_pnl_pct": 29.94378092292953
+      "unrealized_pnl_pct": 32.43443455441029
     },
     {
       "symbol": "SELEC.IS",
@@ -796,12 +847,12 @@
       "stop_price": 68.3746410012341,
       "entry_date": "2026-11-11",
       "days_open": 43,
-      "current_price": 114.4000015258789,
-      "stop_distance_pct": 40.231957963945675,
+      "current_price": 104.0,
+      "stop_distance_pct": 34.25515288342875,
       "is_near_stop": false,
       "is_new_today": false,
       "exit_explanation": "Bu pozisyon, fiyat 68.37 seviyesine (10 gunluk takip stopu, HER GUN guncellenir) geri cekilirse KAPANACAK. Sabit bir cikis tarihi YOK - HER GUN bu formu tekrar kontrol edin.",
-      "unrealized_pnl_pct": 30.37951435540538
+      "unrealized_pnl_pct": 18.526829651263725
     },
     {
       "symbol": "SNGYO.IS",
@@ -813,12 +864,12 @@
       "stop_price": 2.406129089709211,
       "entry_date": "2026-12-03",
       "days_open": 21,
-      "current_price": 2.009999990463257,
-      "stop_distance_pct": 19.70791547887799,
+      "current_price": 2.0,
+      "stop_distance_pct": 20.306454485460556,
       "is_near_stop": false,
       "is_new_today": false,
       "exit_explanation": "Bu pozisyon, fiyat 2.41 seviyesine (10 gunluk takip stopu, HER GUN guncellenir) geri cekilirse KAPANACAK. Sabit bir cikis tarihi YOK - HER GUN bu formu tekrar kontrol edin.",
-      "unrealized_pnl_pct": 6.464864929869496
+      "unrealized_pnl_pct": 6.930213418983254
     },
     {
       "symbol": "TSPOR.IS",
@@ -838,6 +889,23 @@
       "unrealized_pnl_pct": 14.242830171612129
     },
     {
+      "symbol": "TUKAS.IS",
+      "strategy": "donchian",
+      "validation_status": "dogrulanmis",
+      "direction": -1,
+      "applicable": false,
+      "entry_price": 1.7091450381278992,
+      "stop_price": 1.858707131314158,
+      "entry_date": "2026-12-23",
+      "days_open": 1,
+      "current_price": 1.7100000381469727,
+      "stop_distance_pct": 8.696321043848084,
+      "is_near_stop": false,
+      "is_new_today": false,
+      "exit_explanation": "Bu pozisyon, fiyat 1.86 seviyesine (10 gunluk takip stopu, HER GUN guncellenir) geri cekilirse KAPANACAK. Sabit bir cikis tarihi YOK - HER GUN bu formu tekrar kontrol edin.",
+      "unrealized_pnl_pct": -0.05002501250625156
+    },
+    {
       "symbol": "USDTR.IS",
       "strategy": "donchian",
       "validation_status": "dogrulanmis",
@@ -847,12 +915,12 @@
       "stop_price": 4610.61488159126,
       "entry_date": "2026-10-22",
       "days_open": 63,
-      "current_price": 4792.0,
-      "stop_distance_pct": 3.7851652422525,
+      "current_price": 4781.0,
+      "stop_distance_pct": 3.5637966619690395,
       "is_near_stop": false,
       "is_new_today": false,
       "exit_explanation": "Bu pozisyon, fiyat 4610.61 seviyesine (10 gunluk takip stopu, HER GUN guncellenir) geri cekilirse KAPANACAK. Sabit bir cikis tarihi YOK - HER GUN bu formu tekrar kontrol edin.",
-      "unrealized_pnl_pct": 3.3133131449805884
+      "unrealized_pnl_pct": 3.076158210799706
     },
     {
       "symbol": "VAKBN.IS",
@@ -864,12 +932,12 @@
       "stop_price": 30.003202187918824,
       "entry_date": "2026-12-15",
       "days_open": 9,
-      "current_price": 26.780000686645508,
-      "stop_distance_pct": 12.035852944845676,
+      "current_price": 26.139999389648438,
+      "stop_distance_pct": 14.778893988039771,
       "is_near_stop": false,
       "is_new_today": false,
       "exit_explanation": "Bu pozisyon, fiyat 30.00 seviyesine (10 gunluk takip stopu, HER GUN guncellenir) geri cekilirse KAPANACAK. Sabit bir cikis tarihi YOK - HER GUN bu formu tekrar kontrol edin.",
-      "unrealized_pnl_pct": 3.481998687226214
+      "unrealized_pnl_pct": 5.7886321614570075
     },
     {
       "symbol": "VAKKO.IS",
@@ -881,12 +949,12 @@
       "stop_price": 56.19721416254002,
       "entry_date": "2026-10-16",
       "days_open": 69,
-      "current_price": 38.84000015258789,
-      "stop_distance_pct": 44.689016327914786,
+      "current_price": 38.52000045776367,
+      "stop_distance_pct": 45.891000765067545,
       "is_near_stop": false,
       "is_new_today": false,
       "exit_explanation": "Bu pozisyon, fiyat 56.20 seviyesine (10 gunluk takip stopu, HER GUN guncellenir) geri cekilirse KAPANACAK. Sabit bir cikis tarihi YOK - HER GUN bu formu tekrar kontrol edin.",
-      "unrealized_pnl_pct": 22.2811402649567
+      "unrealized_pnl_pct": 22.921459814379848
     },
     {
       "symbol": "YATAS.IS",
@@ -898,12 +966,12 @@
       "stop_price": 23.88865945427422,
       "entry_date": "2026-11-11",
       "days_open": 43,
-      "current_price": 17.520000457763672,
-      "stop_distance_pct": 36.35079240930265,
+      "current_price": 17.350000381469727,
+      "stop_distance_pct": 37.686794980062125,
       "is_near_stop": false,
       "is_new_today": false,
       "exit_explanation": "Bu pozisyon, fiyat 23.89 seviyesine (10 gunluk takip stopu, HER GUN guncellenir) geri cekilirse KAPANACAK. Sabit bir cikis tarihi YOK - HER GUN bu formu tekrar kontrol edin.",
-      "unrealized_pnl_pct": 18.923385014978123
+      "unrealized_pnl_pct": 19.710087661837978
     },
     {
       "symbol": "ZEDUR.IS",
@@ -915,12 +983,12 @@
       "stop_price": 5.375514928011015,
       "entry_date": "2026-10-16",
       "days_open": 69,
-      "current_price": 3.140000104904175,
-      "stop_distance_pct": 71.19473721084675,
+      "current_price": 2.9600000381469727,
+      "stop_distance_pct": 81.60523171399042,
       "is_near_stop": false,
       "is_new_today": false,
       "exit_explanation": "Bu pozisyon, fiyat 5.38 seviyesine (10 gunluk takip stopu, HER GUN guncellenir) geri cekilirse KAPANACAK. Sabit bir cikis tarihi YOK - HER GUN bu formu tekrar kontrol edin.",
-      "unrealized_pnl_pct": 34.6866750993361
+      "unrealized_pnl_pct": 38.43075231254788
     }
   ]
 }
